@@ -1,0 +1,140 @@
+html, body, h1, h2, ul, li, a, figure {
+    margin: 0;
+    padding: 0;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    padding-left: 0;
+    background-color: #23384e;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+main {
+    min-height: calc(100vh - 200px);
+}
+
+nav {
+    background-color: #f7f7f7;
+    padding-left: 50px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #797878;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #797878;
+    font-weight: bold;
+    font-size: 15px;
+    padding-left: 15px;
+    padding-right: 10px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #23384e;
+    text-decoration: underline;
+}
+
+article {
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+article h1 {
+    font-size: 32px;
+    color: #23384e;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+article h2 {
+    font-size: 22px;
+    color: #23384e;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+article p {
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+
+
+
+
+
+footer{
+    background-color: #23384e;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 18px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-top: 40px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.imagen_tema {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border: 2px solid #797878;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.mis_imagenes {
+    width: 300px;
+    height: 200px;
+    border: 2px solid #797878;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+}
+
+.controles {
+    width: 100%;
+    height: 40px;
+    font-size: 16px;
+    font-style: italic;
+    margin-top: 10px;
+    resize: none;
+    border-radius: 15px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+fieldset {
+    border-radius: 15px;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-top: 15px;
+}
+@media screen and (max-width: 650px) {
+    header {
+        padding-left: 0;
+    }
+}
